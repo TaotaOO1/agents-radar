@@ -6,7 +6,272 @@
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
     <atom:link href="https://TaotaOO1.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 21:45:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:46:57 +0000</lastBuildDate>
+    <item>
+      <title>每日 5 条精选推荐 2026-12-05</title>
+      <link>https://TaotaOO1.github.io/agents-radar/#2026-12-05/ai-picks</link>
+      <guid isPermaLink="true">https://TaotaOO1.github.io/agents-radar/#2026-12-05/ai-picks</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>📡 信息雷达 · 2026-12-05 免费规则版：抓取 30 条，去重后保留 30 条候选，生成 5 条推荐。无需 API Key。 今日 5 条推荐 1. Claude still falls for old jailbreak exploits 推荐分：85/100 · HN 324 points · 184 条评论 推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 20/25、AI 相关性 10/20 组成。 查看 Hacker News 讨论 2. My OpenAI Dot made a discovery without me asking 推荐分：85/100 · HN 279 points · 121 条评论 推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 25/25、AI 相关性 5/20 组成。 查看 Hacker News 讨论 3. Did AI rediscover a cryptographic attack NSA had known since 2015? 推荐分：...</description>
+      <content:encoded><![CDATA[<h1>📡 信息雷达 · 2026-12-05</h1>
+<blockquote>
+<p>免费规则版：抓取 30 条，去重后保留 30 条候选，生成 5 条推荐。无需 API Key。</p>
+</blockquote>
+<h2>今日 5 条推荐</h2>
+<h3>1. <a href="https://spectrum.ieee.org/anthropic-ipo-security">Claude still falls for old jailbreak exploits</a></h3>
+<p><strong>推荐分：85/100</strong> · HN 324 points · 184 条评论</p>
+<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 20/25、AI 相关性 10/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50764475">查看 Hacker News 讨论</a></p>
+<h3>2. <a href="https://echo.ls/dots-cwc/">My OpenAI Dot made a discovery without me asking</a></h3>
+<p><strong>推荐分：85/100</strong> · HN 279 points · 121 条评论</p>
+<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 25/25、AI 相关性 5/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50768834">查看 Hacker News 讨论</a></p>
+<h3>3. <a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></h3>
+<p><strong>推荐分：80/100</strong> · HN 806 points · 567 条评论</p>
+<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 20/25、AI 相关性 5/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50762585">查看 Hacker News 讨论</a></p>
+<h3>4. <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a></h3>
+<p><strong>推荐分：78/100</strong> · HN 152 points · 72 条评论</p>
+<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 33/35、讨论 20/20、时效 20/25、AI 相关性 5/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50765700">查看 Hacker News 讨论</a></p>
+<h3>5. <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</a></h3>
+<p><strong>推荐分：77/100</strong> · HN 94 points · 26 条评论</p>
+<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 30/35、讨论 17/20、时效 25/25、AI 相关性 5/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50769342">查看 Hacker News 讨论</a></p>
+<h2>全部候选（最多 30 条）</h2>
+<table>
+<thead>
+<tr>
+<th align="right">排名</th>
+<th align="right">推荐分</th>
+<th>标题</th>
+<th align="right">HN 热度</th>
+<th align="right">评论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td align="right">85</td>
+<td><a href="https://spectrum.ieee.org/anthropic-ipo-security">Claude still falls for old jailbreak exploits</a></td>
+<td align="right">324</td>
+<td align="right">184</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td align="right">85</td>
+<td><a href="https://echo.ls/dots-cwc/">My OpenAI Dot made a discovery without me asking</a></td>
+<td align="right">279</td>
+<td align="right">121</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td align="right">80</td>
+<td><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></td>
+<td align="right">806</td>
+<td align="right">567</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td align="right">78</td>
+<td><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a></td>
+<td align="right">152</td>
+<td align="right">72</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td align="right">77</td>
+<td><a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</a></td>
+<td align="right">94</td>
+<td align="right">26</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td align="right">75</td>
+<td><a href="https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/">Google sent me to collections: GCP&#39;s 20-min AI alert fired 10h late ($76K bill)</a></td>
+<td align="right">581</td>
+<td align="right">321</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td align="right">75</td>
+<td><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI</a></td>
+<td align="right">510</td>
+<td align="right">357</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td align="right">75</td>
+<td><a href="https://futurism.com/artificial-intelligence/openai-financial-trouble">OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot;</a></td>
+<td align="right">360</td>
+<td align="right">324</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td align="right">75</td>
+<td><a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off">Fears over OpenAI missing revenue targets prompt tech sell-off</a></td>
+<td align="right">254</td>
+<td align="right">146</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td align="right">75</td>
+<td><a href="https://github.com/needlestack/lest-c64">C64 3D first person game written in assembly by an LLM</a></td>
+<td align="right">109</td>
+<td align="right">41</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td align="right">74</td>
+<td><a href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/">OpenAI&#39;s matrix multiplication paper solved a harder problem in computer science</a></td>
+<td align="right">104</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td align="right">74</td>
+<td><a href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026">OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false</a></td>
+<td align="right">89</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td align="right">70</td>
+<td><a href="https://www.harvardmagazine.com/ai/ai-legal-responsibility">Who is accountable for the acts of AI systems?</a></td>
+<td align="right">47</td>
+<td align="right">63</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td align="right">68</td>
+<td><a href="https://drawsolve.com/blog/building-with-ai">I quit big tech to build with AI</a></td>
+<td align="right">841</td>
+<td align="right">465</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td align="right">68</td>
+<td><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</a></td>
+<td align="right">563</td>
+<td align="right">203</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td align="right">68</td>
+<td><a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/">Agent harnesses need their eBPF</a></td>
+<td align="right">295</td>
+<td align="right">93</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td align="right">68</td>
+<td><a href="https://claude.com/resources/articles/introducing-personal-finance-in-claude">Personal Finance in Claude</a></td>
+<td align="right">208</td>
+<td align="right">204</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td align="right">67</td>
+<td><a href="https://bfl.ai/blog/flux-3-1">Flux 3.1 Image</a></td>
+<td align="right">183</td>
+<td align="right">75</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td align="right">67</td>
+<td><a href="https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html">Bitcoin drops below $50k on fears AI will crack its encryption</a></td>
+<td align="right">46</td>
+<td align="right">29</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td align="right">65</td>
+<td><a href="https://github.com/NebuSec/ArtexPot">Honeypots that hack the hacking agent back</a></td>
+<td align="right">147</td>
+<td align="right">47</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td align="right">65</td>
+<td><a href="https://artificialanalysis.ai/models/minimax-m4">Minimax M4 Benchmarks on Artificial Analysis</a></td>
+<td align="right">47</td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td align="right">62</td>
+<td><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a></td>
+<td align="right">995</td>
+<td align="right">233</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td align="right">62</td>
+<td><a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/">The bitter lesson ate your AI factory</a></td>
+<td align="right">444</td>
+<td align="right">304</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td align="right">62</td>
+<td><a href="https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding">Man hooks up his 1994 Jeep Cherokee to ChatGPT</a></td>
+<td align="right">277</td>
+<td align="right">161</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td align="right">62</td>
+<td><a href="https://mistral.ai/news/mistral-crash-dynamics/">Mistral Crash Dynamics, aka Crashtral</a></td>
+<td align="right">174</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td align="right">59</td>
+<td><a href="https://offlaneai.com/">Show HN: AI tools that run in browser via WebGPU with no uploads</a></td>
+<td align="right">29</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td align="right">57</td>
+<td><a href="https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html">AI may not be a bubble. But the way we&#39;re financing it might be</a></td>
+<td align="right">25</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td align="right">53</td>
+<td><a href="https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will">AI leaders clash over surrendering human free will</a></td>
+<td align="right">5</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td align="right">47</td>
+<td><a href="https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman">The Woman Who &quot;Debunked&quot; the Claude-Alpöge Riemann Proof</a></td>
+<td align="right">12</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td align="right">41</td>
+<td><a href="https://zcoldwater.github.io/launch-audit-reports/indie-launch-benchmark-2026/">Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC</a></td>
+<td align="right">10</td>
+<td align="right">0</td>
+</tr>
+</tbody></table>
+<h2>评分说明</h2>
+<ul>
+<li>热度：最高 35 分，使用 HN points 的对数刻度，避免头部文章完全碾压其他内容。</li>
+<li>讨论：最高 20 分，根据评论数计算。</li>
+<li>时效：最高 25 分，6 小时内得分最高，随后逐级衰减。</li>
+<li>AI 相关性：最高 20 分，根据标题和链接中的 AI、LLM、Agent 等关键词计算。</li>
+<li>去重：规范化 URL，移除常见追踪参数；重复项保留互动量更高的一条。</li>
+</ul>
+<hr>
+<p><em>由 agents-radar 免费规则模式自动生成；评分透明、可复现，不调用任何付费模型。</em></p>
+]]></content:encoded>
+    </item>
     <item>
       <title>每日 5 条精选推荐 2026-12-04</title>
       <link>https://TaotaOO1.github.io/agents-radar/#2026-12-04/ai-picks</link>
@@ -7671,271 +7936,6 @@
 <td><a href="https://typesafe.ai/blog/dont-call-it-a-decision-model">Don&#39;t Call It a Decision Model</a></td>
 <td align="right">10</td>
 <td align="right">2</td>
-</tr>
-</tbody></table>
-<h2>评分说明</h2>
-<ul>
-<li>热度：最高 35 分，使用 HN points 的对数刻度，避免头部文章完全碾压其他内容。</li>
-<li>讨论：最高 20 分，根据评论数计算。</li>
-<li>时效：最高 25 分，6 小时内得分最高，随后逐级衰减。</li>
-<li>AI 相关性：最高 20 分，根据标题和链接中的 AI、LLM、Agent 等关键词计算。</li>
-<li>去重：规范化 URL，移除常见追踪参数；重复项保留互动量更高的一条。</li>
-</ul>
-<hr>
-<p><em>由 agents-radar 免费规则模式自动生成；评分透明、可复现，不调用任何付费模型。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>每日 5 条精选推荐 2026-11-04</title>
-      <link>https://TaotaOO1.github.io/agents-radar/#2026-11-04/ai-picks</link>
-      <guid isPermaLink="true">https://TaotaOO1.github.io/agents-radar/#2026-11-04/ai-picks</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description>📡 信息雷达 · 2026-11-04 免费规则版：抓取 30 条，去重后保留 30 条候选，生成 5 条推荐。无需 API Key。 今日 5 条推荐 1. US tech giants&amp;#39; hidden AI debt swells 90% to $3.2T in 6 months 推荐分：85/100 · HN 270 points · 118 条评论 推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 25/25、AI 相关性 5/20 组成。 查看 Hacker News 讨论 2. The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer 推荐分：84/100 · HN 249 points · 42 条评论 推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 19/20、时效 25/25、AI 相关性 5/20 组成。 查看 Hacker News 讨论 3. Postman silently auto-...</description>
-      <content:encoded><![CDATA[<h1>📡 信息雷达 · 2026-11-04</h1>
-<blockquote>
-<p>免费规则版：抓取 30 条，去重后保留 30 条候选，生成 5 条推荐。无需 API Key。</p>
-</blockquote>
-<h2>今日 5 条推荐</h2>
-<h3>1. <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months">US tech giants&#39; hidden AI debt swells 90% to $3.2T in 6 months</a></h3>
-<p><strong>推荐分：85/100</strong> · HN 270 points · 118 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 25/25、AI 相关性 5/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50358422">查看 Hacker News 讨论</a></p>
-<h3>2. <a href="https://arxiv.org/abs/2605.29713">The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer</a></h3>
-<p><strong>推荐分：84/100</strong> · HN 249 points · 42 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 19/20、时效 25/25、AI 相关性 5/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50358582">查看 Hacker News 讨论</a></p>
-<h3>3. <a href="https://github.com/postmanlabs/postman-app-support/issues/14370">Postman silently auto-installs AI plugins and attempts to share all API data</a></h3>
-<p><strong>推荐分：80/100</strong> · HN 1053 points · 347 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 20/25、AI 相关性 5/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50354960">查看 Hacker News 讨论</a></p>
-<h3>4. <a href="https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html">Google will turn off search for schools that reject AI</a></h3>
-<p><strong>推荐分：80/100</strong> · HN 562 points · 412 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 20/25、AI 相关性 5/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50353192">查看 Hacker News 讨论</a></p>
-<h3>5. <a href="https://news.ycombinator.com/item?id=50352757">OpenAI seems to be silently re-enabling model training on Codex chats</a></h3>
-<p><strong>推荐分：80/100</strong> · HN 437 points · 136 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 20/25、AI 相关性 5/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50352757">查看 Hacker News 讨论</a></p>
-<h2>全部候选（最多 30 条）</h2>
-<table>
-<thead>
-<tr>
-<th align="right">排名</th>
-<th align="right">推荐分</th>
-<th>标题</th>
-<th align="right">HN 热度</th>
-<th align="right">评论</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="right">1</td>
-<td align="right">85</td>
-<td><a href="https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months">US tech giants&#39; hidden AI debt swells 90% to $3.2T in 6 months</a></td>
-<td align="right">270</td>
-<td align="right">118</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td align="right">84</td>
-<td><a href="https://arxiv.org/abs/2605.29713">The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer</a></td>
-<td align="right">249</td>
-<td align="right">42</td>
-</tr>
-<tr>
-<td align="right">3</td>
-<td align="right">80</td>
-<td><a href="https://github.com/postmanlabs/postman-app-support/issues/14370">Postman silently auto-installs AI plugins and attempts to share all API data</a></td>
-<td align="right">1053</td>
-<td align="right">347</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td align="right">80</td>
-<td><a href="https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html">Google will turn off search for schools that reject AI</a></td>
-<td align="right">562</td>
-<td align="right">412</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td align="right">80</td>
-<td><a href="https://news.ycombinator.com/item?id=50352757">OpenAI seems to be silently re-enabling model training on Codex chats</a></td>
-<td align="right">437</td>
-<td align="right">136</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td align="right">78</td>
-<td><a href="https://www.bloomberg.com/opinion/articles/2026-11-03/ai-investment-boom-demands-stronger-financial-oversight">The AI Boom May Be Sowing Seeds of Another Financial Crisis</a></td>
-<td align="right">70</td>
-<td align="right">67</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td align="right">74</td>
-<td><a href="https://ben.stolovitz.com/posts/how-use-ai-oct-2026/">How I use AI (Oct 2026)</a></td>
-<td align="right">93</td>
-<td align="right">83</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td align="right">73</td>
-<td><a href="https://shkspr.mobi/blog/2026/11/just-a-little-ai-resistance-as-a-treat/">Just a little AI resistance, as a treat</a></td>
-<td align="right">171</td>
-<td align="right">105</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td align="right">71</td>
-<td><a href="https://momentic.ai/">Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app</a></td>
-<td align="right">159</td>
-<td align="right">124</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td align="right">69</td>
-<td><a href="https://github.com/Muvon/octomind">Octomind – open-source AI harness that saves your tokens, static rust</a></td>
-<td align="right">52</td>
-<td align="right">34</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td align="right">68</td>
-<td><a href="https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/">The SEC Should Block Anthropic&#39;s IPO to Protect the Public</a></td>
-<td align="right">397</td>
-<td align="right">313</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td align="right">68</td>
-<td><a href="https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/">Fujifilm to boost tape production 5x as AI fuels archiving demand</a></td>
-<td align="right">388</td>
-<td align="right">173</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td align="right">68</td>
-<td><a href="https://openai.com/index/scaling-git-at-openai/">Scaling Git at OpenAI</a></td>
-<td align="right">264</td>
-<td align="right">179</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td align="right">68</td>
-<td><a href="https://github.com/finic-ai/kairos">Show HN: Kairos – Open-source risk and fraud decisioning platform</a></td>
-<td align="right">64</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td align="right">61</td>
-<td><a href="https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/">LLMs are not superhuman at reading and writing neural network weights</a></td>
-<td align="right">140</td>
-<td align="right">22</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td align="right">59</td>
-<td><a href="https://openathena.ai/blog/there-is-no-posttraining-data-commons/">There is no posttraining data commons</a></td>
-<td align="right">33</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td align="right">57</td>
-<td><a href="https://concepts.laxmena.com/">Show HN: Interactive notes on RLHF, attention, LoRA and LLM evals</a></td>
-<td align="right">40</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td align="right">55</td>
-<td><a href="https://dealroom.co/news/169124-revolut-swaps-claude-code-for-a-chinese-open-weight-model-cutting-its-ai/">Revolut swaps Claude for GLM open-weight model, cutting AI coding bill by 90%</a></td>
-<td align="right">11</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td align="right">55</td>
-<td><a href="https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345">British fintech Revolut slashes AI coding costs 10x by going self-hosted</a></td>
-<td align="right">11</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td align="right">53</td>
-<td><a href="https://www.forbes.com/sites/maryroeloffs/2026/11/03/google-will-cut-off-search-engine-access-to-schools-banning-generative-ai/">Google to cutoff Search Engine access to schools banning Gen. AI</a></td>
-<td align="right">17</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td align="right">52</td>
-<td><a href="https://www.cnbc.com/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html">Binance says hackers used fake job interviews, AI tool to steal $6.3B</a></td>
-<td align="right">20</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td align="right">51</td>
-<td><a href="https://research.klang.ai/papers/the-nordic-token-tax">The Nordic Token Tax</a></td>
-<td align="right">24</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td align="right">51</td>
-<td><a href="https://pirateface.co/articles/one-model-one-swarm">Why Every AI Model Will Ship as a Torrent</a></td>
-<td align="right">12</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td align="right">50</td>
-<td><a href="https://zou-group.github.io/llm-claims-shelf-life/">Mass attempted replication of old findings of LLMs with new models</a></td>
-<td align="right">27</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td align="right">47</td>
-<td><a href="https://finance.yahoo.com/markets/stocks/articles/us-hedge-funds-just-sold-113114644.html">US Hedge Funds Just Sold Every AI Stock They Bought Since 2025</a></td>
-<td align="right">34</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td align="right">47</td>
-<td><a href="https://arstechnica.com/tech-policy/2026/11/nyt-demands-brave-shut-down-its-paywall-blocker-and-end-deals-with-ai-firms/">NYT demands Brave shut down its paywall blocker and end deals with AI firms</a></td>
-<td align="right">14</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td align="right">46</td>
-<td><a href="https://charlesfonseca.substack.com/p/writing-as-an-act-of-rebellion">Writing as an act of rebellion (Despite the AI psychosis)</a></td>
-<td align="right">5</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td align="right">44</td>
-<td><a href="https://www.pymnts.com/news/artificial-intelligence/2026/ikea-turned-8500-call-agents-into-design-consultants/">IKEA Turned 8,500 Call Agents into Design Consultants</a></td>
-<td align="right">7</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td align="right">43</td>
-<td><a href="https://www.theregister.com/ai-and-ml/2026/11/03/nvidia-is-happy-to-take-your-money-whether-youre-using-open-or-closed-models-says-jensen-huang/5307368">Nvidia is happy to take your money whether you&#39;re using open or closed models</a></td>
-<td align="right">6</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td align="right">35</td>
-<td><a href="https://edwardbenson.com/2026/10/embedding-boolean-circuits-in-a-neural-network">Embedding boolean circuits in a neural network</a></td>
-<td align="right">27</td>
-<td align="right">7</td>
 </tr>
 </tbody></table>
 <h2>评分说明</h2>
