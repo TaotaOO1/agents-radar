@@ -6,7 +6,272 @@
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
     <atom:link href="https://TaotaOO1.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 11:57:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:45:16 +0000</lastBuildDate>
+    <item>
+      <title>每日 5 条精选推荐 2026-12-13</title>
+      <link>https://TaotaOO1.github.io/agents-radar/#2026-12-13/ai-picks</link>
+      <guid isPermaLink="true">https://TaotaOO1.github.io/agents-radar/#2026-12-13/ai-picks</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>📡 信息雷达 · 2026-12-13 免费规则版：抓取 30 条，去重后保留 30 条候选，生成 5 条推荐。无需 API Key。 今日 5 条推荐 1. OpenAI reportedly sees major revenue slowdown 推荐分：78/100 · HN 171 points · 148 条评论 推荐理由：社区热度高、讨论充分、与 AI 主题高度相关。评分由热度 33/35、讨论 20/20、时效 15/25、AI 相关性 10/20 组成。 查看 Hacker News 讨论 2. The abc conjecture [pdf] 推荐分：75/100 · HN 557 points · 522 条评论 推荐理由：社区热度高、讨论充分。评分由热度 35/35、讨论 20/20、时效 15/25、AI 相关性 5/20 组成。 查看 Hacker News 讨论 3. Dario Amodei wants to destroy open LLMs through the TRACE Act? 推荐分：73/100 · HN 2084 points · 10...</description>
+      <content:encoded><![CDATA[<h1>📡 信息雷达 · 2026-12-13</h1>
+<blockquote>
+<p>免费规则版：抓取 30 条，去重后保留 30 条候选，生成 5 条推荐。无需 API Key。</p>
+</blockquote>
+<h2>今日 5 条推荐</h2>
+<h3>1. <a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98">OpenAI reportedly sees major revenue slowdown</a></h3>
+<p><strong>推荐分：78/100</strong> · HN 171 points · 148 条评论</p>
+<p>推荐理由：社区热度高、讨论充分、与 AI 主题高度相关。评分由热度 33/35、讨论 20/20、时效 15/25、AI 相关性 10/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50869544">查看 Hacker News 讨论</a></p>
+<h3>2. <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">The abc conjecture [pdf]</a></h3>
+<p><strong>推荐分：75/100</strong> · HN 557 points · 522 条评论</p>
+<p>推荐理由：社区热度高、讨论充分。评分由热度 35/35、讨论 20/20、时效 15/25、AI 相关性 5/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50867875">查看 Hacker News 讨论</a></p>
+<h3>3. <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">Dario Amodei wants to destroy open LLMs through the TRACE Act?</a></h3>
+<p><strong>推荐分：73/100</strong> · HN 2084 points · 1006 条评论</p>
+<p>推荐理由：社区热度高、讨论充分、与 AI 主题高度相关。评分由热度 35/35、讨论 20/20、时效 8/25、AI 相关性 10/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50852005">查看 Hacker News 讨论</a></p>
+<h3>4. <a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a></h3>
+<p><strong>推荐分：73/100</strong> · HN 510 points · 236 条评论</p>
+<p>推荐理由：社区热度高、讨论充分、与 AI 主题高度相关。评分由热度 35/35、讨论 20/20、时效 8/25、AI 相关性 10/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50859326">查看 Hacker News 讨论</a></p>
+<h3>5. <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf">OpenAI claims a proof of Schanuel&#39;s conjecture [pdf]</a></h3>
+<p><strong>推荐分：71/100</strong> · HN 117 points · 74 条评论</p>
+<p>推荐理由：社区热度高、讨论充分。评分由热度 31/35、讨论 20/20、时效 15/25、AI 相关性 5/20 组成。</p>
+<p><a href="https://news.ycombinator.com/item?id=50869920">查看 Hacker News 讨论</a></p>
+<h2>全部候选（最多 30 条）</h2>
+<table>
+<thead>
+<tr>
+<th align="right">排名</th>
+<th align="right">推荐分</th>
+<th>标题</th>
+<th align="right">HN 热度</th>
+<th align="right">评论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td align="right">78</td>
+<td><a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98">OpenAI reportedly sees major revenue slowdown</a></td>
+<td align="right">171</td>
+<td align="right">148</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td align="right">75</td>
+<td><a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">The abc conjecture [pdf]</a></td>
+<td align="right">557</td>
+<td align="right">522</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td align="right">73</td>
+<td><a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">Dario Amodei wants to destroy open LLMs through the TRACE Act?</a></td>
+<td align="right">2084</td>
+<td align="right">1006</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td align="right">73</td>
+<td><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a></td>
+<td align="right">510</td>
+<td align="right">236</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td align="right">71</td>
+<td><a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf">OpenAI claims a proof of Schanuel&#39;s conjecture [pdf]</a></td>
+<td align="right">117</td>
+<td align="right">74</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td align="right">68</td>
+<td><a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a></td>
+<td align="right">1726</td>
+<td align="right">976</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td align="right">68</td>
+<td><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">Search smuggling: AI rigs its research to prove its point</a></td>
+<td align="right">731</td>
+<td align="right">203</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td align="right">68</td>
+<td><a href="https://cryptography-letter.ai">A Statement from Cryptography Researchers</a></td>
+<td align="right">555</td>
+<td align="right">167</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td align="right">68</td>
+<td><a href="https://twitter.com/jcenters/status/2131159012800626885">Claude suspected I was removing DRM from Kindle books I own and shut itself down</a></td>
+<td align="right">518</td>
+<td align="right">355</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td align="right">68</td>
+<td><a href="https://news.ycombinator.com/item?id=50854831">Ask HN: Technical books for learning AI?</a></td>
+<td align="right">359</td>
+<td align="right">147</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td align="right">67</td>
+<td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Gemini Transcribe 1</a></td>
+<td align="right">587</td>
+<td align="right">297</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td align="right">67</td>
+<td><a href="https://arxiv.org/abs/2509.24372">Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</a></td>
+<td align="right">223</td>
+<td align="right">42</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td align="right">67</td>
+<td><a href="https://claude.com/pricing">Claude Ultra Plan now only 10x Pro</a></td>
+<td align="right">62</td>
+<td align="right">65</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td align="right">67</td>
+<td><a href="https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf">Algebraic Independence of Odd Zeta Values [pdf]</a></td>
+<td align="right">62</td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td align="right">66</td>
+<td><a href="https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid">SciFi Book Awards Browser</a></td>
+<td align="right">17</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td align="right">63</td>
+<td><a href="https://news.ycombinator.com/item?id=50859956">Ask HN: Why doesn&#39;t Anthropic ship a software factory?</a></td>
+<td align="right">99</td>
+<td align="right">132</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td align="right">62</td>
+<td><a href="https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html">Is your son an open source AI hacker?</a></td>
+<td align="right">1150</td>
+<td align="right">200</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td align="right">62</td>
+<td><a href="https://openface.co/">OpenFace – A permanent archive for open-source AI models</a></td>
+<td align="right">993</td>
+<td align="right">183</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td align="right">62</td>
+<td><a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">US govt and frontier AI labs plotting to kill off open-weight AI models?</a></td>
+<td align="right">976</td>
+<td align="right">501</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td align="right">62</td>
+<td><a href="https://github.com/BaaRai/ARTEX">Artex: AI autonomous penetration testing system</a></td>
+<td align="right">211</td>
+<td align="right">79</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td align="right">62</td>
+<td><a href="https://eraofai.org/">Show HN: AI Era: an open timeline of artificial intelligence since 1700</a></td>
+<td align="right">96</td>
+<td align="right">40</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td align="right">60</td>
+<td><a href="https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to">I asked my agent for a Kubernetes cluster. It built me Buubernetes</a></td>
+<td align="right">61</td>
+<td align="right">51</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td align="right">56</td>
+<td><a href="https://news.ycombinator.com/item?id=50840628">Show HN: Cekura – Benchmarking emotional intelligence in voice AI</a></td>
+<td align="right">81</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td align="right">52</td>
+<td><a href="https://www.zach.be/p/tensordyne-is-making-ai-compute-more">Tensordyne is making AI more efficient using logarithms</a></td>
+<td align="right">99</td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td align="right">51</td>
+<td><a href="https://cribbinsb.github.io/nanocodec/">Show HN: I left AI agents running for 15 days to build a video codec</a></td>
+<td align="right">20</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td align="right">50</td>
+<td><a href="https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy">A.I. Wealth Is Transforming Philanthropy</a></td>
+<td align="right">16</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td align="right">46</td>
+<td><a href="https://wasp.sh/blog/2026/12/03/should-you-read-ai-code">Understanding your code matters more then ever</a></td>
+<td align="right">54</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td align="right">45</td>
+<td><a href="https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language">Human babies are better than AI at learning language</a></td>
+<td align="right">9</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td align="right">45</td>
+<td><a href="https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/">Math war erupts as OpenAI undercuts Anthropic proof claims</a></td>
+<td align="right">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td align="right">44</td>
+<td><a href="https://www.bloomberg.com/news/articles/2026-12-11/san-francisco-s-ai-fueled-boom-has-renters-facing-surge-pricing-buyouts">What It&#39;s Like to Be a Renter in America&#39;s Hottest Housing Market</a></td>
+<td align="right">4</td>
+<td align="right">1</td>
+</tr>
+</tbody></table>
+<h2>评分说明</h2>
+<ul>
+<li>热度：最高 35 分，使用 HN points 的对数刻度，避免头部文章完全碾压其他内容。</li>
+<li>讨论：最高 20 分，根据评论数计算。</li>
+<li>时效：最高 25 分，6 小时内得分最高，随后逐级衰减。</li>
+<li>AI 相关性：最高 20 分，根据标题和链接中的 AI、LLM、Agent 等关键词计算。</li>
+<li>去重：规范化 URL，移除常见追踪参数；重复项保留互动量更高的一条。</li>
+</ul>
+<hr>
+<p><em>由 agents-radar 免费规则模式自动生成；评分透明、可复现，不调用任何付费模型。</em></p>
+]]></content:encoded>
+    </item>
     <item>
       <title>每日 5 条精选推荐 2026-12-12</title>
       <link>https://TaotaOO1.github.io/agents-radar/#2026-12-12/ai-picks</link>
@@ -7663,271 +7928,6 @@
 <td align="right">38</td>
 <td><a href="https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/">Google Search gets a major upgrade with Gemini 4 Hydrogen</a></td>
 <td align="right">6</td>
-<td align="right">0</td>
-</tr>
-</tbody></table>
-<h2>评分说明</h2>
-<ul>
-<li>热度：最高 35 分，使用 HN points 的对数刻度，避免头部文章完全碾压其他内容。</li>
-<li>讨论：最高 20 分，根据评论数计算。</li>
-<li>时效：最高 25 分，6 小时内得分最高，随后逐级衰减。</li>
-<li>AI 相关性：最高 20 分，根据标题和链接中的 AI、LLM、Agent 等关键词计算。</li>
-<li>去重：规范化 URL，移除常见追踪参数；重复项保留互动量更高的一条。</li>
-</ul>
-<hr>
-<p><em>由 agents-radar 免费规则模式自动生成；评分透明、可复现，不调用任何付费模型。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>每日 5 条精选推荐 2026-11-12</title>
-      <link>https://TaotaOO1.github.io/agents-radar/#2026-11-12/ai-picks</link>
-      <guid isPermaLink="true">https://TaotaOO1.github.io/agents-radar/#2026-11-12/ai-picks</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>📡 信息雷达 · 2026-11-12 免费规则版：抓取 30 条，去重后保留 30 条候选，生成 5 条推荐。无需 API Key。 今日 5 条推荐 1. United Airlines bans AI agents from booking flights on behalf of travelers 推荐分：90/100 · HN 428 points · 412 条评论 推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 25/25、AI 相关性 10/20 组成。 查看 Hacker News 讨论 2. Gemini Decisions API 推荐分：85/100 · HN 298 points · 96 条评论 推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 20/25、AI 相关性 10/20 组成。 查看 Hacker News 讨论 3. My AI agents found an unmapped Maya site? 推荐分：80/100 · HN 938 points ·...</description>
-      <content:encoded><![CDATA[<h1>📡 信息雷达 · 2026-11-12</h1>
-<blockquote>
-<p>免费规则版：抓取 30 条，去重后保留 30 条候选，生成 5 条推荐。无需 API Key。</p>
-</blockquote>
-<h2>今日 5 条推荐</h2>
-<h3>1. <a href="https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/">United Airlines bans AI agents from booking flights on behalf of travelers</a></h3>
-<p><strong>推荐分：90/100</strong> · HN 428 points · 412 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 25/25、AI 相关性 10/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50458900">查看 Hacker News 讨论</a></p>
-<h3>2. <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/">Gemini Decisions API</a></h3>
-<p><strong>推荐分：85/100</strong> · HN 298 points · 96 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 35/35、讨论 20/20、时效 20/25、AI 相关性 10/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50456791">查看 Hacker News 讨论</a></p>
-<h3>3. <a href="https://pietromiotti.com/latest/maya-site">My AI agents found an unmapped Maya site?</a></h3>
-<p><strong>推荐分：80/100</strong> · HN 938 points · 339 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、与 AI 主题高度相关。评分由热度 35/35、讨论 20/20、时效 15/25、AI 相关性 10/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50452455">查看 Hacker News 讨论</a></p>
-<h3>4. <a href="https://lpeproject.org/blog/your-retirement-savings-are-fueling-the-ai-bubble/">Retirement Savings Are Fueling the AI Bubble</a></h3>
-<p><strong>推荐分：77/100</strong> · HN 141 points · 148 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 32/35、讨论 20/20、时效 20/25、AI 相关性 5/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50457164">查看 Hacker News 讨论</a></p>
-<h3>5. <a href="https://machinelearning.apple.com/research/faster-retrieval">Faster Retrieval for Better, More Efficient RAG</a></h3>
-<p><strong>推荐分：75/100</strong> · HN 170 points · 29 条评论</p>
-<p>推荐理由：社区热度高、讨论充分、发布时间新。评分由热度 33/35、讨论 17/20、时效 20/25、AI 相关性 5/20 组成。</p>
-<p><a href="https://news.ycombinator.com/item?id=50455633">查看 Hacker News 讨论</a></p>
-<h2>全部候选（最多 30 条）</h2>
-<table>
-<thead>
-<tr>
-<th align="right">排名</th>
-<th align="right">推荐分</th>
-<th>标题</th>
-<th align="right">HN 热度</th>
-<th align="right">评论</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="right">1</td>
-<td align="right">90</td>
-<td><a href="https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/">United Airlines bans AI agents from booking flights on behalf of travelers</a></td>
-<td align="right">428</td>
-<td align="right">412</td>
-</tr>
-<tr>
-<td align="right">2</td>
-<td align="right">85</td>
-<td><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/">Gemini Decisions API</a></td>
-<td align="right">298</td>
-<td align="right">96</td>
-</tr>
-<tr>
-<td align="right">3</td>
-<td align="right">80</td>
-<td><a href="https://pietromiotti.com/latest/maya-site">My AI agents found an unmapped Maya site?</a></td>
-<td align="right">938</td>
-<td align="right">339</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td align="right">77</td>
-<td><a href="https://lpeproject.org/blog/your-retirement-savings-are-fueling-the-ai-bubble/">Retirement Savings Are Fueling the AI Bubble</a></td>
-<td align="right">141</td>
-<td align="right">148</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td align="right">75</td>
-<td><a href="https://machinelearning.apple.com/research/faster-retrieval">Faster Retrieval for Better, More Efficient RAG</a></td>
-<td align="right">170</td>
-<td align="right">29</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td align="right">75</td>
-<td><a href="https://cabird.com/talks/shipping-faster/">AI, activity, and outcomes in software engineering</a></td>
-<td align="right">107</td>
-<td align="right">102</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td align="right">74</td>
-<td><a href="https://blog.atuin.sh/threads-agent-sessions/">Atuin Threads: All your agent sessions on every machine</a></td>
-<td align="right">194</td>
-<td align="right">75</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td align="right">70</td>
-<td><a href="https://github.com/klad-app/klad">Show HN: Klad, a paint app your coding agent can drive (source-available)</a></td>
-<td align="right">73</td>
-<td align="right">30</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td align="right">70</td>
-<td><a href="https://news.ycombinator.com/item?id=50455811">Launch HN: Pomerado (YC F26) – Turn any website into an MCP for agents</a></td>
-<td align="right">50</td>
-<td align="right">40</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td align="right">68</td>
-<td><a href="https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/">AI usage generates a fragile codebase</a></td>
-<td align="right">632</td>
-<td align="right">608</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td align="right">68</td>
-<td><a href="https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/">Apple has new Mac app coming to make running local AI models easy</a></td>
-<td align="right">518</td>
-<td align="right">528</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td align="right">68</td>
-<td><a href="https://www.vulncheck.com/blog/anthropic-glasswing-november-update">Tracking Anthropic-discovered vulnerabilities</a></td>
-<td align="right">447</td>
-<td align="right">219</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td align="right">68</td>
-<td><a href="https://github.com/GoogleChrome/modern-web-guidance">Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives</a></td>
-<td align="right">425</td>
-<td align="right">142</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td align="right">68</td>
-<td><a href="https://claude.com/resources/articles/sheets-whiteboards-data">Claude Whiteboards, Claude Sheets, and Claude Data</a></td>
-<td align="right">281</td>
-<td align="right">216</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td align="right">67</td>
-<td><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Claude Fable 5.2 and Mythos 5.2</a></td>
-<td align="right">910</td>
-<td align="right">1039</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td align="right">66</td>
-<td><a href="https://alexwang.ai/posts/reasoning-as-pathfinding/">What objective is reasoning solving?</a></td>
-<td align="right">155</td>
-<td align="right">78</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td align="right">65</td>
-<td><a href="https://babuschk.in/posts/2026-01-25-life-on-claude-nine.html">Life on Claude Nine</a></td>
-<td align="right">130</td>
-<td align="right">85</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td align="right">63</td>
-<td><a href="https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/">Amazon saves millions by replacing Sonnet 4.6 with Strands Decider</a></td>
-<td align="right">721</td>
-<td align="right">257</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td align="right">61</td>
-<td><a href="https://oshea00.github.io/posts/tinygpt-visualizer/">Tools for exploring the souls of large language models</a></td>
-<td align="right">39</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td align="right">59</td>
-<td><a href="https://www.tomshardware.com/tech-industry/drones/3-500-ai-laser-robots-patrol-norwegian-salmon-farms-killing-sea-lice-parasites-get-zapped-by-high-tech-alternative-to-harsh-chemical-baths">Laser-armed AI submarine robots patrol Norwegian salmon farms, killing sea lice</a></td>
-<td align="right">29</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td align="right">59</td>
-<td><a href="https://developer.chrome.com/blog/modern-web-guidance-v1">Modern Web Guidance 1.0: The web platform expertise your coding agent is missing</a></td>
-<td align="right">22</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td align="right">58</td>
-<td><a href="https://tis-100.wincon.dev/">LLMs Play Zachtronics&#39; TIS-100</a></td>
-<td align="right">91</td>
-<td align="right">22</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td align="right">54</td>
-<td><a href="https://docs.modelplane.ai/guides/inference-guide">An Open Field Guide to Inference Engineering</a></td>
-<td align="right">92</td>
-<td align="right">10</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td align="right">53</td>
-<td><a href="https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo">Just say no to Anthropic&#39;s IPO</a></td>
-<td align="right">9</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td align="right">51</td>
-<td><a href="https://arstechnica.com/tech-policy/2026/08/zlibrary-my-beloved-anthropic-staff-chats-extolling-piracy-cited-in-sony-suit/">&quot;Zlibrary my beloved&quot;: Anthropic staff chats extolling piracy cited in Sony suit</a></td>
-<td align="right">13</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td align="right">46</td>
-<td><a href="https://www.withbeaker.ai/blog/weight-space-programming">Adventures in Weight Space Programming</a></td>
-<td align="right">5</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td align="right">45</td>
-<td><a href="https://www.wsj.com/tech/ai/united-airlines-is-banning-ai-bots-from-booking-flights-5b514b38">United Airlines Is Banning AI Bots from Booking Flights</a></td>
-<td align="right">3</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td align="right">43</td>
-<td><a href="https://github.com/OpenTSLM/TimeNet">TimeNet: Open-source data infrastructure for Temporal Foundation Models</a></td>
-<td align="right">47</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td align="right">39</td>
-<td><a href="https://twitter.com/evilmathkid/status/2120581574584582301">37% on ARC-AGI-2 Kaggle Without LLMs</a></td>
-<td align="right">3</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td align="right">37</td>
-<td><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2">Prompting Claude Fable 5.2</a></td>
-<td align="right">12</td>
 <td align="right">0</td>
 </tr>
 </tbody></table>
